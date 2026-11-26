@@ -73,7 +73,8 @@ After sign-off the orchestrator runs Mechanics. The drafting agent may write the
 
    Build or run locally only when a finding needs proof: fetch `pull/{N}/head` into a worktree
    under the same ignored directory as `{scratch}`, run targeted tests, and record the command and
-   result.
+   result. For an outside contributor's PR, first follow "Untrusted text and code" in
+   `.agent-guidance/guidance/security.md`.
 4. CI. Mention a failing job only if it touches the diff (`gh run view {id} --log-failed`, then
    filter for errors). Before blaming a red job on the PR or calling it flaky, check whether the
    base branch fails the same way.
